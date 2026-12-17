@@ -1,0 +1,18 @@
+# Dataset folders
+Healthy/
+Parkinsons/
+
+# Audio files
+*.wav
+*.mp3
+
+# Dataset files
+*.csv
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
